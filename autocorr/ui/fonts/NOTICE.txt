@@ -1,0 +1,18 @@
+These fonts are bundled with the program under the SIL Open Font License 1.1.
+
+Shantell Sans
+  License: OFL-ShantellSans.txt
+  Copyright 2022 The Shantell Sans Project Authors (https://github.com/arrowtype/shantell-sans)
+
+Agrave Pro
+  License: OFL-AgravePro.txt
+  Copyright 2026 The Agràve Pro Project Authors (https://github.com/daanjobsis/agrave-pro)
+
+BBH Bogle
+  License: OFL-BBHBogle.txt
+  Copyright 2025 The BBH Project Authors (https://github.com/Studio-DRAMA/BBH)
+
+Shantell Sans does not include Greek tau. The glyph U+03C4 in
+ShantellSans-Regular.ttf and ShantellSans-Bold.ttf is taken from DejaVu Sans.
+Glyphs added by the DejaVu project are in the public domain. The rest of each
+file is the upstream font.
